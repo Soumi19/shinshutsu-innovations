@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "app-development",
+    "title": "Mobile app development",
+    "icon": "Smartphone",
+    "order": 1,
+    "tagline": "Build an Android or iOS app for booking appointments, managing field visits or finding local events.",
+    "description": "Give customers a simple way to book a slot, or help field staff finish a job when their signal drops. We design the screens, connect your data and prepare your app for release.",
+    "features": [
+      "App design and prototyping",
+      "Android and iOS engineering",
+      "Testing and store release"
+    ],
+    "tech": [
+      "Flutter",
+      "React Native",
+      "Swift",
+      "Kotlin",
+      "Firebase"
+    ],
+    "image_url": "/media/mobile-app.webp"
+  },
+  {
+    "slug": "website-development",
+    "title": "Website development",
+    "icon": "Globe",
+    "order": 2,
+    "tagline": "Turn searches into enquiries with a responsive business website, product catalogue or editable landing page.",
+    "description": "Help visitors find a product, compare services and send an enquiry from any device. We build responsive websites with editable content and search-friendly HTML.",
+    "features": [
+      "Page structure and design",
+      "Content management",
+      "Technical SEO"
+    ],
+    "tech": [
+      "React",
+      "Next.js",
+      "WordPress",
+      "Node.js",
+      "Headless CMS"
+    ],
+    "image_url": "/media/website.webp"
+  },
+  {
+    "slug": "crm-development",
+    "title": "Custom CRM development",
+    "icon": "Network",
+    "order": 3,
+    "tagline": "Bring leads, quotes and follow-ups into a shared sales pipeline with clear ownership for every deal.",
+    "description": "Track a customer from their first enquiry to a repeat order. We build customer relationship management systems around the stages, approvals and reporting your sales team uses.",
+    "features": [
+      "Lead capture and routing",
+      "Follow-ups and approvals",
+      "Migration and reporting"
+    ],
+    "tech": [
+      "React",
+      "Python",
+      "PostgreSQL",
+      "MongoDB",
+      "Webhooks"
+    ],
+    "image_url": "/media/crm.webp"
+  },
+  {
+    "slug": "software-development",
+    "title": "Custom software development",
+    "icon": "Code2",
+    "order": 4,
+    "tagline": "Replace manual handovers with booking systems, inventory tools, ERP modules and SaaS platforms.",
+    "description": "When orders, bookings or stock changes depend on several spreadsheets, it is easy to lose track of the latest update. We build business software that keeps those records connected.",
+    "features": [
+      "Business applications",
+      "SaaS platforms",
+      "Deployment and handover"
+    ],
+    "tech": [
+      "Python",
+      "Node.js",
+      "Docker",
+      "AWS",
+      "Azure"
+    ],
+    "image_url": "/media/software.webp"
+  },
+  {
+    "slug": "chatbot-creation",
+    "title": "AI chatbot development",
+    "icon": "Bot",
+    "order": 5,
+    "tagline": "Answer routine questions on your website or WhatsApp and hand complex requests to your team.",
+    "description": "Customers often ask the same questions about products, service areas and appointments. An AI assistant can search your approved material, collect an enquiry and ask a person to step in when needed.",
+    "features": [
+      "Knowledge base setup",
+      "Website and WhatsApp chat",
+      "Human handover"
+    ],
+    "tech": [
+      "Knowledge retrieval",
+      "WhatsApp Business API",
+      "Web widgets",
+      "Node.js"
+    ],
+    "image_url": "/media/chatbot.webp"
+  },
+  {
+    "slug": "e-commerce-development",
+    "title": "E-commerce development",
+    "icon": "ShoppingBag",
+    "order": 6,
+    "tagline": "Connect your online catalogue, checkout, stock records and order updates in one shopping journey.",
+    "description": "Make it easier to choose a product, check availability and complete a purchase on a phone. We connect storefront design to the fulfilment process behind each order.",
+    "features": [
+      "Product discovery",
+      "Cart and checkout",
+      "Order management"
+    ],
+    "tech": [
+      "React",
+      "Next.js",
+      "Product APIs",
+      "Webhooks"
+    ],
+    "image_url": "/media/commerce.webp"
+  },
+  {
+    "slug": "api-integration",
+    "title": "API integration and automation",
+    "icon": "Workflow",
+    "order": 7,
+    "tagline": "Connect your CRM, website and operations tools so staff can stop copying records between systems.",
+    "description": "Remove repeated data entry between applications. We plan which system owns each record, connect the available APIs and give staff a way to resolve failed updates.",
+    "features": [
+      "Integration planning",
+      "Workflow automation",
+      "Recovery and monitoring"
+    ],
+    "tech": [
+      "REST APIs",
+      "Webhooks",
+      "Node.js",
+      "Python"
+    ],
+    "image_url": "/media/interface.webp"
+  },
+  {
+    "slug": "business-dashboards",
+    "title": "Business intelligence dashboards",
+    "icon": "ChartColumn",
+    "order": 8,
+    "tagline": "Compare sales, stock and team activity across branches with dashboards built from your existing records.",
+    "description": "Give managers a consistent view of sales and operations. We agree how each measure is calculated, connect the available data and make it possible to inspect the records behind a total.",
+    "features": [
+      "Data preparation",
+      "Performance dashboards",
+      "Reporting routines"
+    ],
+    "tech": [
+      "SQL",
+      "Python",
+      "PostgreSQL",
+      "React"
+    ],
+    "image_url": "/media/analytics.webp"
+  }
+]
